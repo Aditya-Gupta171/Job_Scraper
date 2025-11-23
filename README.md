@@ -54,7 +54,6 @@ This will install:
 
 - `selenium` - Web automation
 - `undetected-chromedriver` - Bypass bot detection
-- `beautifulsoup4` - HTML parsing (optional)
 
 ## 🚀 Usage
 
