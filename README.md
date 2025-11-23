@@ -25,7 +25,6 @@ Before you begin, ensure you have the following installed:
 
 ```bash
 git clone <repository-url>
-cd hirist_scraper
 ```
 ### Step 2: Create Virtual Environment
 
